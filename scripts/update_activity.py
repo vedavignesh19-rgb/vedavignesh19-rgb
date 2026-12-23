@@ -84,7 +84,7 @@ def render(user):
             grid.append((col, row, round(x,2), round(138+row*16.7,2), palette[rank[day["contributionLevel"]]]))
     # Animate the actual activity calendar rather than creating a duplicate grid.
     grid.sort(key=lambda c: (c[0], c[1] if c[0] % 2 == 0 else -c[1]))
-    duration=24
+    duration=36
     cell_width=round(step*.8,2)
     for index,(_,_,x,y,color) in enumerate(grid):
         nodes.append(rect(x,y,cell_width,13.4,palette[0]))
@@ -95,7 +95,7 @@ def render(user):
     nodes.append('<g aria-label="Animated purple contribution snake">')
     for i,color in enumerate(["#c4b5fd","#a78bfa","#8b5cf6","#7c3aed","#6d28d9"]):
         eyes='<circle cx="-2" cy="-2" r="1" fill="#fff"/><circle cx="2" cy="-2" r="1" fill="#fff"/>' if i==4 else ''
-        nodes.append(f'<g><circle r="{4.4+i*.55:.2f}" fill="{color}"/>{eyes}<animateMotion path="{path}" dur="{duration}s" begin="{(4-i)*.04:.2f}s" repeatCount="indefinite" calcMode="paced"/></g>')
+        nodes.append(f'<g><circle r="{4.4+i*.55:.2f}" fill="{color}"/>{eyes}<animateMotion path="{path}" dur="{duration}s" begin="{(4-i)*.06:.2f}s" repeatCount="indefinite" calcMode="paced"/></g>')
     nodes.append('</g>')
     for label,row in [("Mon",1),("Wed",3),("Fri",5)]:
         nodes.append(text(22,148+16.7*row,label,12,"#64748b"))
