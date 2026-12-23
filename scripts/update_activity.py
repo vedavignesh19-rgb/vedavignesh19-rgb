@@ -67,6 +67,7 @@ def render(user):
         x=22+i*240
         nodes += [rect(x,48,226,65,"#ffffff",8,"#dbe4ef"), text(x+14,77,value,24,"#172d45",'font-weight="700"'), text(x+14,98,label)]
     step=880/len(weeks)
+    grid=[]
     seen_months=set()
     last_label=-99
     for col,week in enumerate(weeks):
@@ -80,7 +81,22 @@ def render(user):
                 if col-last_label>=2:
                     nodes.append(text(round(x,2),130,date.strftime("%b"),11,"#6b8095"))
                     last_label=col
-            nodes.append(rect(round(x,2),round(138+row*16.7,2),round(step*.8,2),13.4,palette[rank[day["contributionLevel"]]]))
+            grid.append((col, row, round(x,2), round(138+row*16.7,2), palette[rank[day["contributionLevel"]]]))
+    # Animate the actual activity calendar rather than creating a duplicate grid.
+    grid.sort(key=lambda c: (c[0], c[1] if c[0] % 2 == 0 else -c[1]))
+    duration=24
+    cell_width=round(step*.8,2)
+    for index,(_,_,x,y,color) in enumerate(grid):
+        nodes.append(rect(x,y,cell_width,13.4,palette[0]))
+        if color != palette[0]:
+            t=min(.99999,max(.00001,index/(len(grid)-1)))
+            nodes.append(rect(x,y,cell_width,13.4,color).replace('/>', f'><animate attributeName="opacity" values="1;0;0" keyTimes="0;{t:.5f};1" calcMode="discrete" dur="{duration}s" repeatCount="indefinite"/></rect>'))
+    path="M"+" L".join(f"{x+cell_width/2:.2f} {y+6.7:.2f}" for _,_,x,y,_ in grid)
+    nodes.append('<g aria-label="Animated purple contribution snake">')
+    for i,color in enumerate(["#c4b5fd","#a78bfa","#8b5cf6","#7c3aed","#6d28d9"]):
+        eyes='<circle cx="-2" cy="-2" r="1" fill="#fff"/><circle cx="2" cy="-2" r="1" fill="#fff"/>' if i==4 else ''
+        nodes.append(f'<g><circle r="{4.4+i*.55:.2f}" fill="{color}"/>{eyes}<animateMotion path="{path}" dur="{duration}s" begin="{(4-i)*.04:.2f}s" repeatCount="indefinite" calcMode="paced"/></g>')
+    nodes.append('</g>')
     for label,row in [("Mon",1),("Wed",3),("Fri",5)]:
         nodes.append(text(22,148+16.7*row,label,12,"#64748b"))
     nodes.append(text(22,275,"Source: GitHub contribution calendar · updated "+updated,11,"#64748b"))
