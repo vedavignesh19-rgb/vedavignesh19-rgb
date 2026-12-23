@@ -103,6 +103,12 @@ May 2025 – July 2025
 
 This dashboard uses GitHub contribution data, with a daily refresh scheduled via GitHub Actions. The date shown on the dashboard indicates the most recent data snapshot.
 
+### Contribution snake
+
+<p align="center">
+  <img src="./assets/contribution-snake.svg" width="100%" alt="Animated snake eating GitHub contribution squares"/>
+</p>
+
 ## Connect with me
 
 I'm interested in connecting with AI automation engineers, agentic AI builders and people working on practical intelligent systems.
