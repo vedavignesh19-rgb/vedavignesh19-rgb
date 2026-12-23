@@ -38,6 +38,7 @@ My professional focus is AI Automation and Agentic AI Engineering. I'm intereste
 |:---|:---|:---|
 | **FlowForge AI** | An Agentic Workflow Automation Platform in development, designed to turn natural-language task descriptions into structured automation workflows. | Agentic AI · Workflow design · API integration |
 | **Home Service Finder** | A project focused on helping users discover home service providers. | Service discovery · Application development |
+| **[IncidentMind AI](https://github.com/vedavignesh19-rgb/IncidentMind-AI)** | AI-powered incident response assistant that investigates incidents, analyzes possible root causes, and uses persistent memory from verified past resolutions. | Python · FastAPI · React · Groq · Hindsight · Band AI |
 
 [Explore my public repositories →](https://github.com/vedavignesh19-rgb?tab=repositories)
 
