@@ -92,7 +92,7 @@ May 2025 – July 2025
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/vedavignesh19-rgb#js-contribution-activity-description"><img src="./assets/activity.svg" width="100%" alt="GitHub activity dashboard showing contribution calendar, current streak, longest streak and public repository count"/></a>
+  <a href="https://github.com/vedavignesh19-rgb#js-contribution-activity-description"><img src="./assets/activity.svg" width="100%" alt="GitHub activity dashboard with animated purple snake, contribution calendar, streaks and public repository count"/></a>
 </p>
 
 <p align="center">
@@ -102,12 +102,6 @@ May 2025 – July 2025
 </p>
 
 This dashboard uses GitHub contribution data, with a daily refresh scheduled via GitHub Actions. The date shown on the dashboard indicates the most recent data snapshot.
-
-### Contribution snake
-
-<p align="center">
-  <img src="./assets/contribution-snake.svg" width="100%" alt="Animated snake eating GitHub contribution squares"/>
-</p>
 
 ## Connect with me
 
