@@ -92,18 +92,16 @@ May 2025 – July 2025
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/vedavignesh19-rgb"><img src="https://github-readme-activity-graph.vercel.app/graph?username=vedavignesh19-rgb&amp;bg_color=101729&amp;color=67E8F9&amp;line=A78BFA&amp;point=F8FAFC&amp;area=true&amp;area_color=2563EB&amp;hide_border=true&amp;radius=12" width="100%" alt="GitHub contribution activity graph"/></a>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vedavignesh19-rgb&amp;show_icons=true&amp;hide_border=true&amp;bg_color=101729&amp;title_color=67E8F9&amp;icon_color=A78BFA&amp;text_color=E2E8F0" width="48%" alt="GitHub statistics"/>
-  <img src="https://streak-stats.demolab.com?user=vedavignesh19-rgb&amp;background=101729&amp;hide_border=true&amp;ring=67E8F9&amp;fire=A78BFA&amp;currStreakLabel=67E8F9&amp;sideLabels=E2E8F0&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=94A3B8" width="48%" alt="GitHub contribution streak"/>
-</p>
-<p align="center">
-  <a href="https://github.com/vedavignesh19-rgb#js-contribution-activity-description">Live GitHub contribution calendar</a> ·
-  <a href="https://github.com/vedavignesh19-rgb?tab=repositories">Public repositories</a>
+  <a href="https://github.com/vedavignesh19-rgb#js-contribution-activity-description"><img src="./assets/activity.svg" width="100%" alt="GitHub activity dashboard showing contribution calendar, current streak, longest streak and public repository count"/></a>
 </p>
 
-Activity cards use third-party GitHub data services and may be cached. GitHub's contribution calendar is the authoritative source.
+<p align="center">
+  <a href="https://github.com/vedavignesh19-rgb#js-contribution-activity-description">Live GitHub activity</a> ·
+  <a href="https://github.com/vedavignesh19-rgb?tab=repositories">Public repositories</a> ·
+  <a href="./.github/workflows/profile-activity.yml">Profile activity workflow</a>
+</p>
+
+This dashboard uses GitHub contribution data, with a daily refresh scheduled via GitHub Actions. The date shown on the dashboard indicates the most recent data snapshot.
 
 ## Connect with me
 
